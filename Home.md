@@ -6,6 +6,7 @@ API Invitation: https://voat.co/v/voatdev/comments/88531
 Documentation: http://fakevout.azurewebsites.net/api/help
 
 Get Frontpage: https://voat.co/api/frontpage  
+Get Subverse Frontpage: https://voat.co/api/subversefrontpage?subverse=science  
 
 Account: mjlaboratories
 Password: shhnotinfrontofthekids
