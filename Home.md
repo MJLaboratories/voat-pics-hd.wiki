@@ -5,6 +5,8 @@ Welcome to the voat-pics-hd wiki!
 API Invitation: https://voat.co/v/voatdev/comments/88531  
 Documentation: http://fakevout.azurewebsites.net/api/help
 
+Get Frontpage: https://voat.co/api/frontpage  
+
 Account: mjlaboratories
 Password: shhnotinfrontofthekids
 
