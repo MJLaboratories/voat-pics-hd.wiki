@@ -9,6 +9,7 @@ Account: mjlaboratories
 Password: shhnotinfrontofthekids
 
 Public API Key: wAOfcur2eJyySCtJiEk52w==
+
 Private Keys: http://fakevout.azurewebsites.net/account/apikeys
 
 #Development Tools
